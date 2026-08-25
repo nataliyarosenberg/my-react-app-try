@@ -16,6 +16,7 @@ import babel from "@rolldown/plugin-babel";
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: "/my-react-app-try/",
   plugins: [
     react(),
     babel({
